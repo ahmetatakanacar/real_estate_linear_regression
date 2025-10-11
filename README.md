@@ -29,7 +29,7 @@ This project predicts **house prices per unit area** using the *Real Estate Valu
 
 | Price vs Stores | True vs Predicted |
 |-----------------|------------------|
-| ![](figures/price_vs_stores.png) | ![](figures/true_vs_pred.png) |
+| ![](figures/price_vs_stores.png) | ![](figures/true_vs_predicted.png) |
 
 | Residuals Histogram |
 |---------------------|
