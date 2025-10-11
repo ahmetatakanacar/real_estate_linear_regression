@@ -2,6 +2,8 @@ Real Estate Price Prediction (Linear Regression)
 
 This project predicts **house prices per unit area** using the *Real Estate Valuation* dataset.
 
+Dataset: https://www.kaggle.com/datasets/quantbruce/real-estate-price-prediction
+
 ---
 
 ##Steps
