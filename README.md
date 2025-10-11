@@ -25,7 +25,7 @@ This project predicts **house prices per unit area** using the *Real Estate Valu
 ##Key Plots
 | Correlation Heatmap | Price vs MRT Distance |
 |----------------------|----------------------|
-| ![](figures/correlation_heatmap.png) | ![](figures/price_vs_mrt.png) |
+| ![](figures/heatmap.png) | ![](figures/price_vs_mrt.png) |
 
 | Price vs Stores | True vs Predicted |
 |-----------------|------------------|
