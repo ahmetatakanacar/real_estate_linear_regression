@@ -18,8 +18,8 @@ Dataset: https://www.kaggle.com/datasets/quantbruce/real-estate-price-prediction
 | R²     | 0.67 |
 
 ## Key Plots
-![](figures/correlation_heatmap.png)
+![](figures/heatmap.png)
 ![](figures/price_vs_mrt.png)
 ![](figures/price_vs_stores.png)
-![](figures/true_vs_pred.png)
+![](figures/true_vs_predicted.png)
 ![](figures/residuals_hist.png)
